@@ -1,20 +1,21 @@
-filename = 'skinlayers3d-fabric-1.11.2-mc1.20.1.jar'
+filename = 'skinlayers3d-fabric-1.11.4-mc1.20.1.jar'
 name = '3d-Skin-Layers'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.11.2'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.11.4'
 
 [download]
-hash = 'd27ba70fccd42bf73ccdc3fe080e9f17751a39afc41479d986e35660677b116393d3709413130541741869aaba77a60638eefe7f9588d37242c083ca1537014f'
+hash = '3a1b05587cd84ed03ae6d056ed15829ad0a52953858a67389f874fc2ef815e401d3e8493adea67f5ab8e0a9fb36c4fcc67937aa52cbff9ef8feb030ddfe96756'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/zV5r3pPn/versions/ehuN4Oh0/skinlayers3d-fabric-1.11.2-mc1.20.1.jar'
+url = 'https://cdn.modrinth.com/data/zV5r3pPn/versions/JzJIXHNT/skinlayers3d-fabric-1.11.4-mc1.20.1.jar'
 
 [update.modrinth]
 mod-id = 'zV5r3pPn'
-version = 'ehuN4Oh0'
+version = 'JzJIXHNT'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'P7dR8mSH'

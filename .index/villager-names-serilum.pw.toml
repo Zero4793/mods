@@ -1,20 +1,21 @@
-filename = 'villagernames-1.20.1-8.5.jar'
+filename = 'villagernames-1.20.1-9.0.jar'
 name = 'Villager Names'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.20.1-8.5-fabric+forge+neo'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.20.1-9.0-fabric+forge+neo'
 
 [download]
-hash = 'dff4f8cfdef8ad846e4d087f9cdf106fafd583cdcde064d3d891f7f404c8b71add509fb28bc0dcfaeb0bf9a77bc4eee919f9aa5882bfb535f9a09a351c3b8c42'
+hash = '03fff5ea1557f5c6a01a3580ffbd8f68e4fe67e18c95e9efc03aaead433cd6315adc2493054b2047124bd4558ecec74286233f635dda91bdc95adae335e2ba90'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/gqRXDo8B/versions/2THA99E5/villagernames-1.20.1-8.5.jar'
+url = 'https://cdn.modrinth.com/data/gqRXDo8B/versions/H2laOFO6/villagernames-1.20.1-9.0.jar'
 
 [update.modrinth]
 mod-id = 'gqRXDo8B'
-version = '2THA99E5'
+version = 'H2laOFO6'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'e0M1UDsY'

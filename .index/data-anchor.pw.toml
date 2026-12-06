@@ -1,20 +1,21 @@
-filename = 'Data_Anchor-fabric-1.20.1-1.0.0.20.jar'
+filename = 'Data_Anchor-fabric-1.20.1-1.0.0.24.jar'
 name = 'Data Anchor'
-side = 'both'
+side = ''
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.0.0.20-fabric'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.0.24-fabric'
 
 [download]
-hash = '4132ddc684d11af9b109c7c48df8fd82d0648e9d89c9f049788c336249c98b5bf7b5d274083369245acfaa286d45a69c34d9108653583dc73aec290c941f61cd'
+hash = '43227dfdf1a2f393f6a99fc7a8283f200341843351c7a852f54d6003f195413ed8aa89fd3959fa2414786df7812e1fb2674eee75e0d9eb6df682922923db3210'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/z2XEADmE/versions/27s9uein/Data_Anchor-fabric-1.20.1-1.0.0.20.jar'
+url = 'https://cdn.modrinth.com/data/z2XEADmE/versions/HCEAdHqr/Data_Anchor-fabric-1.20.1-1.0.0.24.jar'
 
 [update.modrinth]
 mod-id = 'z2XEADmE'
-version = '27s9uein'
+version = 'HCEAdHqr'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'P7dR8mSH'

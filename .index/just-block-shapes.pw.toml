@@ -1,20 +1,21 @@
-filename = 'justblockshapes-0.4.0+1.20.1-fabric.jar'
+filename = 'justblockshapes-0.5.0+1.20.1-fabric.jar'
 name = 'Just Block Shapes'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '0.4.0'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '0.5.0'
 
 [download]
-hash = '010371c0766332885b2d80ac04d248cf8e7905df96e1dbf1c1f3626ef2388ee47d36314e36cf09430f0cde8530d1238d1eedc8d60368b4c6197e9ff1de843ec3'
+hash = 'baa3ba07b4f77616f4d4248c87354827cecb5e5519ca7c90de3b9fe68f64d458685858d3c65cf680b603c4fecdcefedffe882bd16deb5d11499331c984497ded'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/yggUWseW/versions/fJxu2sLv/justblockshapes-0.4.0%2B1.20.1-fabric.jar'
+url = 'https://cdn.modrinth.com/data/yggUWseW/versions/Bf9M9ZCf/justblockshapes-0.5.0%2B1.20.1-fabric.jar'
 
 [update.modrinth]
 mod-id = 'yggUWseW'
-version = 'fJxu2sLv'
+version = 'Bf9M9ZCf'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'P7dR8mSH'

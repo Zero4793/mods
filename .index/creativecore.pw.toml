@@ -1,20 +1,21 @@
-filename = 'CreativeCore_FABRIC_v2.12.39_mc1.20.1.jar'
+filename = 'CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar'
 name = 'CreativeCore'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '2.12.39'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.12.42'
 
 [download]
-hash = '2368a12742ef1f1b1a033c6c6f68a953e0b9b0a2ca5d0cb092cd901be411edcbcd9a9c323d07b34957b208cefdb1670aacd31bdde2e522c8aca7cb7dc51c103c'
+hash = 'ddc1838c3e5ccb102b8f3744911009404e03fa3d4341278cc4038d7e3f2c99d60e2c9f15db9afd5b6f6f8e8960b9caebf7da83fc922884cc60ddac62eabfc6d5'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/OsZiaDHq/versions/XdbR4wAI/CreativeCore_FABRIC_v2.12.39_mc1.20.1.jar'
+url = 'https://cdn.modrinth.com/data/OsZiaDHq/versions/6RGWec5b/CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar'
 
 [update.modrinth]
 mod-id = 'OsZiaDHq'
-version = 'XdbR4wAI'
+version = '6RGWec5b'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'P7dR8mSH'

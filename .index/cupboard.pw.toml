@@ -1,18 +1,19 @@
-filename = 'cupboard-fabric-1.20.1-3.7.jar'
-name = 'Cupboard'
-side = 'server'
+filename = 'cupboard-fabric-1.20.1-4.2.jar'
+name = 'cupboard'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'cupboard-fabric-1.20.1-3.7.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'cupboard-fabric-1.20.1-4.2.jar'
 
 [download]
-hash = 'e9edd7de12cee080f1bc367e9b31d47ca4660f31'
+hash = '6ffc17ebb5bde11f5cacb571e52bc8ac4bbcb0f2'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7906355
+file-id = 8888918
 project-id = 326652

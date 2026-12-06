@@ -1,20 +1,21 @@
-filename = 'inventorytotem-1.20.1-3.4.jar'
+filename = 'inventorytotem-1.20.1-3.6.jar'
 name = 'Inventory Totem'
-side = 'server'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.20.1-3.4-fabric+forge+neo'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.20.1-3.6-fabric+forge+neo'
 
 [download]
-hash = '1ade16e67b8bf42d8479312763ebf44ffdbc2fb257eecc157679fc2aa7226b8d79f068c01d7af262dde66d489c261ede99613915b45e59ce2699548cbd377cd7'
+hash = '3a06f4ace01d790235ecfb80183f1628197677bab2b6c0cedd36a4f6a7e837cb0998114e347565c872bf4e821911586af5d50c9ec96e6b9516808c2865e0dde5'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/yQj7xqEM/versions/FdstVlDW/inventorytotem-1.20.1-3.4.jar'
+url = 'https://cdn.modrinth.com/data/yQj7xqEM/versions/rp4op1bH/inventorytotem-1.20.1-3.6.jar'
 
 [update.modrinth]
 mod-id = 'yQj7xqEM'
-version = 'FdstVlDW'
+version = 'rp4op1bH'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'e0M1UDsY'

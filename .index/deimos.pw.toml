@@ -1,18 +1,19 @@
-filename = 'deimos-1.20.1-fabric-2.7.jar'
+filename = 'deimos-1.20.1-fabric-2.9.jar'
 name = 'Deimos'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.20.1-fabric-2.7'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.20.1-fabric-2.9'
 
 [download]
-hash = '7976bff6c4c83423aa2ac03021127c5161931c72cf020adaf3387f335edbb31f47b44a9aeb4f2fab75d5ddbe4ebc00c16835a5c6cdee38da56f2c090846ec201'
+hash = '3043feb079cc7770de9542d5afe5f8f00720060b8ecaaed77fe4611aadb04143d31dd1ec3e4ab83b7c4dcadd33123c1b6c3fe97876e0e7e1535b321d4c6649a7'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/WQaxNzFg/versions/xlSsGjNY/deimos-1.20.1-fabric-2.7.jar'
+url = 'https://cdn.modrinth.com/data/WQaxNzFg/versions/Vt3h8bBS/deimos-1.20.1-fabric-2.9.jar'
 
 [update.modrinth]
 mod-id = 'WQaxNzFg'
-version = 'xlSsGjNY'
+version = 'Vt3h8bBS'
