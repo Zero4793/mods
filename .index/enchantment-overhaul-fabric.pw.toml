@@ -1,0 +1,19 @@
+filename = 'enchantment-overhaul-0.7.0+1.20.1.jar'
+name = 'Enchantment Overhaul'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1', '1.20.2', '1.20.3', '1.20.4', '1.20.5', '1.20.6' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '0.7.0-beta+1.20.1'
+
+[download]
+hash = 'f7e979748cfd2625130203dd13efa7085c6ecc5c8e2e3ad0f43a2429fb1bbd3e5a9c00ec3e9458026d0599cea40ec4b0c844fe78d37067bd9e018ef7788f28f4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/iPA46eKp/versions/9DAcBY08/enchantment-overhaul-0.7.0%2B1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'iPA46eKp'
+version = '9DAcBY08'
