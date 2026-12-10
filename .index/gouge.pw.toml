@@ -1,0 +1,22 @@
+filename = 'gouge-1.8.5-mc1.20.1-fabric.jar'
+name = 'Gouge'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.8.5'
+
+[download]
+hash = 'bb391e2e5c4e6b0770c661a51a3738bf75504c05067ea9dbe3c75fa5019cfa44e7fb5a94003a4c73e1090dac75ad3f89df35d851d16a4e59b0dd7273a463eb2e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/7ZwT9z3D/versions/Y4e782e5/gouge-1.8.5-mc1.20.1-fabric.jar'
+
+[update.modrinth]
+mod-id = '7ZwT9z3D'
+version = 'Y4e782e5'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
